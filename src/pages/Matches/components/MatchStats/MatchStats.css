@@ -1,0 +1,123 @@
+.match-stats {
+  background: white;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  border: 1px solid #eaeaea;
+}
+
+.stats-title {
+  font-size: 1.3rem;
+  color: #7f8c8d;
+  font-weight: 600;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.stats-number {
+  margin-bottom: 30px;
+}
+
+.number-value {
+  font-size: 4.5rem;
+  font-weight: 800;
+  color: #3498db;
+  line-height: 1;
+  display: block;
+  text-align: center;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.stat-item {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.stat-item:hover {
+  transform: translateY(-2px);
+}
+
+.stat-item.live {
+  border-color: #e74c3c;
+  background: linear-gradient(135deg, #ffeaea 0%, #fff5f5 100%);
+}
+
+.stat-item.scheduled {
+  border-color: #f39c12;
+  background: linear-gradient(135deg, #fff4e6 0%, #fffaf0 100%);
+}
+
+.stat-item.completed {
+  border-color: #2ecc71;
+  background: linear-gradient(135deg, #eaffea 0%, #f5fff5 100%);
+}
+
+.stat-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.stat-icon {
+  font-size: 1.5rem;
+}
+
+.live-icon {
+  color: #e74c3c;
+  animation: pulse 1.5s infinite;
+}
+
+.scheduled-icon {
+  color: #f39c12;
+}
+
+.completed-icon {
+  color: #2ecc71;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  color: #7f8c8d;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2c3e50;
+  display: block;
+}
+
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.5; }
+  100% { opacity: 1; }
+}
+
+@media (max-width: 768px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .number-value {
+    font-size: 3.5rem;
+  }
+  
+  .stat-value {
+    font-size: 1.8rem;
+  }
+}

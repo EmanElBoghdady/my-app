@@ -1,0 +1,16 @@
+.training-list {
+  display: flex;
+}
+
+.training-list.empty {
+  background: white;
+  padding: 40px 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.no-trainings {
+  color: #7f8c8d;
+  font-size: 1.1rem;
+}

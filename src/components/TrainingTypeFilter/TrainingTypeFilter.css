@@ -1,0 +1,34 @@
+.training-type-filter {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.type-btn {
+  flex: 1;
+  padding: 12px;
+  background: white;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  color: #555;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.type-btn.active {
+  border-color: #3498db;
+  background: #3498db;
+  color: white;
+}
+
+.type-btn:hover:not(.active) {
+  border-color: #3498db;
+  color: #3498db;
+}
+
+@media (max-width: 768px) {
+  .training-type-filter {
+    flex-direction: column;
+  }
+}

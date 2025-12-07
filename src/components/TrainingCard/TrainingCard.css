@@ -1,0 +1,107 @@
+.training-card {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  border-left: 5px solid #2994db;
+  border-right: 1px solid #e0e0e0;
+  border-top: 1px solid #e0e0e0;
+  border-bottom: 1px solid #e0e0e0;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.training-card:hover {
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.training-card .card-header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+}
+
+.training-title {
+  color: #2c3e50;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+.training-title:hover{
+  color: #3498db;
+}
+.training-sport {
+  background: #e8f4fc;
+  color: #2994db;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.card-content {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.training-detail {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.training-detail i{
+  color: #3498db;
+  font-size: .9375rem;
+}
+
+.training-detail .detail-value {
+  color: #7f8c8d;
+  font-size: 0.9rem;
+  margin-bottom: 2px;
+}
+
+.detail-value {
+  color: #2c3e50;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.view-details-btn {
+  width: 100%;
+  padding: 9px;
+  background: white;
+  color: #2472a5;
+  border: 1px solid #3498db;
+  border-radius: 8px;
+  font-size: .75rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-top: 10px;
+}
+
+.view-details-btn:hover {
+  background: #e0f0fb;
+}
+
+@media (max-width: 768px) {
+  .training-card {
+    padding: 20px;
+  }
+  
+  .card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  
+  .card-content {
+    grid-template-columns: 1fr;
+  }
+  
+  .training-title {
+    font-size: 1.3rem;
+  }
+}

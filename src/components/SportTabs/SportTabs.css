@@ -1,0 +1,44 @@
+.sport-tabs {
+  margin-bottom: 25px;
+}
+
+.sport-tab {
+  padding: 10px;
+  margin-right: 10px;
+  border: 2px solid #e0e0e0;
+  background: white;
+  border-radius: 10px;
+  font-size: .75rem;
+  font-weight: 600;
+  color: #555;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.sport-tab.active {
+  border-color: #3498db;
+  background: #3498db;
+  color: white;
+}
+
+.sport-tab:hover:not(.active) {
+  border-color: #3498db;
+  color: #3498db;
+}
+
+@media (max-width: 768px) {
+  .sport-tabs {
+    flex-direction: column;
+  }
+  
+  .sport-tab {
+    padding: 7px;
+  }
+
+  .sport-tabs{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+  }
+
+}

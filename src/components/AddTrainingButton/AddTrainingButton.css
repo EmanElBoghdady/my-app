@@ -1,0 +1,22 @@
+.add-training-btn {
+  padding: 5px;
+  background: #1087d6;
+  border: 2px solid #1f8ad1;
+  border-radius: 12px;
+  color: white;
+  font-size: .75rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 25px;
+  transition: all 0.3s ease;
+}
+
+.add-training-btn:hover {
+  background: #2c93d7;
+  
+}
+
+.plus-icon {
+  margin-right: 10px;
+  font-size: 1.3rem;
+}
