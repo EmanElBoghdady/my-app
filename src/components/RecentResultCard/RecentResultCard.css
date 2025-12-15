@@ -1,0 +1,78 @@
+.res-card {
+  background: white;
+  padding: 22px;
+  border-radius: 14px;
+  border-left: #3498db 6px solid;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease;
+}
+
+.res-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.res-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.res-card-header .sport-type {
+  font-size: .75rem;
+  color: #3498db;
+  border: #3498db 1px solid;
+  border-radius: 10px;
+  padding: 3px 6px;
+}
+
+.tag-completed {
+  font-size: 10px;
+  font-weight: 700;
+  text-align: right;
+  color: #168e3e;
+  background-color: #c4efd2;
+  border-radius: 10px;
+  padding: 3px 6px;
+}
+
+.frist-team,
+.second-team {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #777;
+  font-size: 10px;
+}
+
+.frist-team {
+  margin-bottom: 10px;
+}
+
+.second-team {
+  margin-top: 10px;
+  margin-bottom: 18px;
+}
+
+.score {
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.report-btn {
+  margin-top: 18px;
+  width: 100%;
+  background: white;
+  color: #0b63e5;
+  padding: 5px;
+  border-radius: 10px;
+  border: 1px solid #0b63e5;
+  cursor: pointer;
+  font-size: 14px;
+  background-color: #e4eef4;
+  transition: background 0.3s ease;
+}
+
+.report-btn:hover {
+  background: #d8e7f0;
+}

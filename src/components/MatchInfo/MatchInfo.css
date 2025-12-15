@@ -1,0 +1,12 @@
+.match-info {
+  margin-top: 12px;
+  color: #6f6f6f;
+  font-size: 14px;
+}
+
+.match-info-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}

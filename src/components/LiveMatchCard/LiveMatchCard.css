@@ -1,0 +1,81 @@
+.live-card {
+  background: white;
+  padding: 22px;
+  border-radius: 14px;
+  border-left: #3498db 6px solid;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: box-shadow 0.3s ease;
+}
+.live-card:hover{
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+.live-card-header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+
+}
+.live-card-header .sport-type{
+  font-size: .75rem;
+  color: #3498db;
+  border: #3498db 1px solid;
+  border-radius: 10px;
+  padding: 3px 6px;
+}
+.live-tag {
+  color: red;
+  font-size: .75rem;
+  margin-bottom: 12px;
+  background-color: rgb(247, 176, 176);
+  border-radius: 10px;
+  padding: 3px 6px;
+  animation: live 1s infinite;
+}
+.frist-team , .second-team{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #777;
+  font-size: 10px;
+}
+.score {
+  font-size: 10px;
+  color: #777;
+}
+
+.vs {
+  font-size: 14px;
+  color: #777;
+  text-align: center;
+}
+
+.watch-btn {
+  margin-top: 18px;
+  width: 100%;
+  background: red;
+  padding: 5px;
+  border-radius: 10px;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.watch-btn:hover {
+  background: rgb(177, 32, 32);
+}
+
+
+@keyframes live {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 1;
+  }
+}

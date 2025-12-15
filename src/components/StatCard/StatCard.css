@@ -1,0 +1,19 @@
+.stat-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.stat-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0b63e5;
+}
+
+.stat-label {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #666;
+}
